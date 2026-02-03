@@ -1,0 +1,10 @@
+mydictionary={
+    "name":"Jacob",
+    "age":11,
+    "grade":6
+}
+print(mydictionary["age"])
+mydictionary["gender"]="male"
+print(mydictionary)
+mydictionary.pop("grade")
+print(mydictionary)
